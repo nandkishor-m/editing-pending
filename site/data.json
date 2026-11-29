@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T20:23:54.708Z",
+  "fetchedAt": "2026-11-29T01:27:04.541Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -14,5 +14,14 @@
       "baseType": "type/BigInteger"
     }
   ],
-  "rows": []
+  "rows": [
+    [
+      "Hewlett Volkswagen, LP",
+      7
+    ],
+    [
+      null,
+      7
+    ]
+  ]
 }
