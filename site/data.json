@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T17:43:34.282Z",
+  "fetchedAt": "2026-11-29T23:20:17.673Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -14,5 +14,14 @@
       "baseType": "type/BigInteger"
     }
   ],
-  "rows": []
+  "rows": [
+    [
+      "Fred Anderson Honda",
+      1
+    ],
+    [
+      null,
+      1
+    ]
+  ]
 }
