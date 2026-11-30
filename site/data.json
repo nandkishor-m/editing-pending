@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T04:19:20.361Z",
+  "fetchedAt": "2026-11-30T15:45:21.320Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -14,5 +14,54 @@
       "baseType": "type/BigInteger"
     }
   ],
-  "rows": []
+  "rows": [
+    [
+      null,
+      22
+    ],
+    [
+      "Capital Chevrolet Inc.",
+      5
+    ],
+    [
+      "Eastern Digital",
+      4
+    ],
+    [
+      "Speedway Car Sales",
+      4
+    ],
+    [
+      "Gettel Automotive Group",
+      2
+    ],
+    [
+      "ZT Automotive",
+      1
+    ],
+    [
+      "Toronto Honda",
+      1
+    ],
+    [
+      "North Park Lincoln",
+      1
+    ],
+    [
+      "Davidson Auto Group",
+      1
+    ],
+    [
+      "Jim Schmidt Automotive",
+      1
+    ],
+    [
+      "Rim Revolution LLC",
+      1
+    ],
+    [
+      "Dobbs Equity Partners, LLC",
+      1
+    ]
+  ]
 }
