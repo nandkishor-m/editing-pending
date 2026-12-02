@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T06:10:33.669Z",
+  "fetchedAt": "2026-12-02T02:17:53.093Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -17,26 +17,34 @@
   "rows": [
     [
       null,
-      17
+      19
     ],
     [
-      "Certified Import Auto Sales",
-      8
+      "Bergstrom Automotive",
+      6
     ],
     [
-      "greenway auto group 2",
+      "Faircy Automotive",
+      5
+    ],
+    [
+      "Covert Auto Group",
       4
     ],
     [
-      "Eastern Digital",
-      2
+      "Drivemax USA",
+      1
     ],
     [
-      "Performance Automotive Network",
-      2
+      "LUXURY IMPORTS",
+      1
     ],
     [
-      "Germain of Beavercreek I, LLC dba Germain Ford of ",
+      "Russ Darrow Group, Inc.",
+      1
+    ],
+    [
+      "Greenway Automotive Group",
       1
     ]
   ]
