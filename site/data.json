@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T01:29:01.563Z",
+  "fetchedAt": "2026-12-04T21:37:21.114Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -17,14 +17,102 @@
   "rows": [
     [
       null,
+      51
+    ],
+    [
+      "ZT Automotive",
+      7
+    ],
+    [
+      "Preston Motor Automotive Group",
+      6
+    ],
+    [
+      "MyCar: Trucktown",
+      4
+    ],
+    [
+      "Bud Clary Chevrolet, INC",
+      4
+    ],
+    [
+      "Asbury Automotive Management L.L.C",
+      3
+    ],
+    [
+      "Covert Auto Group",
+      3
+    ],
+    [
+      "Icon Motors Group",
+      3
+    ],
+    [
+      "Novacti",
       2
     ],
     [
-      "Gettel Automotive Group",
+      "Impex Auto Sales",
+      2
+    ],
+    [
+      "Davidson Auto Group",
+      2
+    ],
+    [
+      "Rim Revolution LLC",
+      2
+    ],
+    [
+      "Cornhusker Auto Center",
       1
     ],
     [
-      "Bob Johnson Automotive Group",
+      "c360-centauro",
+      1
+    ],
+    [
+      "Yemm Auto",
+      1
+    ],
+    [
+      "Rochester Toyota",
+      1
+    ],
+    [
+      "Teton solutions Group",
+      1
+    ],
+    [
+      "World Car Auto Group",
+      1
+    ],
+    [
+      "Charlie Clark Hyundai",
+      1
+    ],
+    [
+      "Ryan Buick GMC Cadillac",
+      1
+    ],
+    [
+      "Northtown Automotive",
+      1
+    ],
+    [
+      "Alliance Automotive of Westchester LLC dba White P",
+      1
+    ],
+    [
+      "Bravo Automotive Group, LLC",
+      1
+    ],
+    [
+      "Wood Motor Company",
+      1
+    ],
+    [
+      "Janssen Kool Honda",
       1
     ],
     [
