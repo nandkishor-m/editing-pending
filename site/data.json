@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T21:37:21.114Z",
+  "fetchedAt": "2026-12-05T03:03:18.707Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -17,74 +17,66 @@
   "rows": [
     [
       null,
-      51
+      67
     ],
     [
-      "ZT Automotive",
-      7
+      "SI Vallett Auto Sales",
+      11
     ],
     [
-      "Preston Motor Automotive Group",
+      "Wood Motor Company",
       6
     ],
     [
-      "MyCar: Trucktown",
+      "Springfield Luxury Automall",
       4
     ],
     [
-      "Bud Clary Chevrolet, INC",
-      4
-    ],
-    [
-      "Asbury Automotive Management L.L.C",
+      "West Mitsubishi",
       3
     ],
     [
-      "Covert Auto Group",
+      "Hershey Motors",
       3
     ],
     [
-      "Icon Motors Group",
+      "Island Auto Sales",
       3
     ],
     [
-      "Novacti",
+      "MEI Inc",
+      3
+    ],
+    [
+      "Subaru Calgary",
       2
     ],
     [
-      "Impex Auto Sales",
+      "Loeppky Auto Sales",
       2
     ],
     [
-      "Davidson Auto Group",
+      "DealerVision.com",
       2
     ],
     [
-      "Rim Revolution LLC",
+      "Faircy Automotive",
       2
     ],
     [
-      "Cornhusker Auto Center",
-      1
+      "Nyle Maxwell CDJR Taylor",
+      2
     ],
     [
-      "c360-centauro",
-      1
+      "Gettel Automotive Group",
+      2
     ],
     [
-      "Yemm Auto",
-      1
+      "Mazda of Fargo & Kia of Fargo",
+      2
     ],
     [
-      "Rochester Toyota",
-      1
-    ],
-    [
-      "Teton solutions Group",
-      1
-    ],
-    [
-      "World Car Auto Group",
+      "MP auto Sales LLC DBA Carizona",
       1
     ],
     [
@@ -96,11 +88,39 @@
       1
     ],
     [
-      "Northtown Automotive",
+      "Joshua Trownsell",
       1
     ],
     [
-      "Alliance Automotive of Westchester LLC dba White P",
+      "Gedi Route Cars Inc.",
+      1
+    ],
+    [
+      "Roanoke Motors Inc",
+      1
+    ],
+    [
+      "Dream Automotive",
+      1
+    ],
+    [
+      "Asa Auto Plaza Of Austin",
+      1
+    ],
+    [
+      "Jim Schmidt Automotive",
+      1
+    ],
+    [
+      "Moses Auto Group",
+      1
+    ],
+    [
+      "Median Media LLC",
+      1
+    ],
+    [
+      "Jenkins Auto Group",
       1
     ],
     [
@@ -108,15 +128,35 @@
       1
     ],
     [
-      "Wood Motor Company",
+      "Turn Auto Mall",
       1
     ],
     [
-      "Janssen Kool Honda",
+      "Preston Motor Automotive Group",
       1
     ],
     [
-      "carvago2",
+      "Pixel Cars",
+      1
+    ],
+    [
+      "Greenway Automotive Group",
+      1
+    ],
+    [
+      "Boardman Subaru and Imports",
+      1
+    ],
+    [
+      "Russ Darrow Group, Inc.",
+      1
+    ],
+    [
+      "Simmons-Rockwell Automotive Dealerships",
+      1
+    ],
+    [
+      "Runde Chevrolet, Inc.",
       0
     ]
   ]
