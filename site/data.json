@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T11:45:04.320Z",
+  "fetchedAt": "2026-12-05T19:32:10.079Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -16,12 +16,28 @@
   ],
   "rows": [
     [
-      "Starling Chevrolet",
+      null,
       7
     ],
     [
-      null,
-      7
+      "Impex Auto Sales",
+      2
+    ],
+    [
+      "C.A.R. Automotive LLC",
+      2
+    ],
+    [
+      "Flexcar",
+      1
+    ],
+    [
+      "Apex Automotive Group",
+      1
+    ],
+    [
+      "Pritchard Companies",
+      1
     ],
     [
       "Runde Chevrolet, Inc.",
