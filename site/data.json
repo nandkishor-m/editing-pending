@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T19:32:10.079Z",
+  "fetchedAt": "2026-12-06T01:09:24.210Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -16,27 +16,11 @@
   ],
   "rows": [
     [
+      "Mercedes-Benz of Portsmouth",
+      1
+    ],
+    [
       null,
-      7
-    ],
-    [
-      "Impex Auto Sales",
-      2
-    ],
-    [
-      "C.A.R. Automotive LLC",
-      2
-    ],
-    [
-      "Flexcar",
-      1
-    ],
-    [
-      "Apex Automotive Group",
-      1
-    ],
-    [
-      "Pritchard Companies",
       1
     ],
     [
