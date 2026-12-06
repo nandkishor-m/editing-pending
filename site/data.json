@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T08:49:30.762Z",
+  "fetchedAt": "2026-12-06T17:29:25.446Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -16,11 +16,15 @@
   ],
   "rows": [
     [
-      "Runde Chevrolet, Inc.",
-      0
+      "Bergstrom Automotive",
+      1
     ],
     [
       null,
+      1
+    ],
+    [
+      "Runde Chevrolet, Inc.",
       0
     ]
   ]
