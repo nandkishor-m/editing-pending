@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T23:33:49.678Z",
+  "fetchedAt": "2026-12-07T04:32:15.924Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -16,16 +16,12 @@
   ],
   "rows": [
     [
+      "IM Marketplace GmBH",
+      12
+    ],
+    [
       null,
-      4
-    ],
-    [
-      "Your Choice Auto LLC",
-      2
-    ],
-    [
-      "Icon Motors Group",
-      2
+      12
     ],
     [
       "Runde Chevrolet, Inc.",
