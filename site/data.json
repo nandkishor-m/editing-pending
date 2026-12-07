@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T04:32:15.924Z",
+  "fetchedAt": "2026-12-07T16:04:25.676Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -16,12 +16,36 @@
   ],
   "rows": [
     [
-      "IM Marketplace GmBH",
-      12
+      null,
+      14
     ],
     [
-      null,
-      12
+      "Rawian Oy",
+      6
+    ],
+    [
+      "Twin Pine Ford",
+      2
+    ],
+    [
+      "Jenkins Auto Group",
+      2
+    ],
+    [
+      "Speedway Car Sales",
+      1
+    ],
+    [
+      "Rick Weaver Chevrolet",
+      1
+    ],
+    [
+      "Van Horn Automotive Group",
+      1
+    ],
+    [
+      "Asbury Automotive Management L.L.C",
+      1
     ],
     [
       "Runde Chevrolet, Inc.",
