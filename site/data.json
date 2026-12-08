@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T04:57:09.308Z",
+  "fetchedAt": "2026-12-08T16:14:14.738Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -17,18 +17,50 @@
   "rows": [
     [
       null,
+      44
+    ],
+    [
+      "The Used Car Guys GMBH",
+      24
+    ],
+    [
+      "ZT Automotive",
       5
     ],
     [
-      "Carolina Motor Company",
+      "Toronto Honda",
+      4
+    ],
+    [
+      "Mazda of Fargo & Kia of Fargo",
       3
     ],
     [
-      "Lexus Of Orland",
+      "DealerVision.com",
+      2
+    ],
+    [
+      "Car Bazaar",
       1
     ],
     [
-      "Covert Auto Group",
+      "ROSI Automotive Group",
+      1
+    ],
+    [
+      "Vatland Auto Group",
+      1
+    ],
+    [
+      "Rim Revolution LLC",
+      1
+    ],
+    [
+      "Van Horn Automotive Group",
+      1
+    ],
+    [
+      "Paragon Motors of Woodside Inc dba Paragon Honda",
       1
     ],
     [
