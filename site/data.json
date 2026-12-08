@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T16:04:25.676Z",
+  "fetchedAt": "2026-12-08T04:57:09.308Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -17,34 +17,18 @@
   "rows": [
     [
       null,
-      14
+      5
     ],
     [
-      "Rawian Oy",
-      6
+      "Carolina Motor Company",
+      3
     ],
     [
-      "Twin Pine Ford",
-      2
-    ],
-    [
-      "Jenkins Auto Group",
-      2
-    ],
-    [
-      "Speedway Car Sales",
+      "Lexus Of Orland",
       1
     ],
     [
-      "Rick Weaver Chevrolet",
-      1
-    ],
-    [
-      "Van Horn Automotive Group",
-      1
-    ],
-    [
-      "Asbury Automotive Management L.L.C",
+      "Covert Auto Group",
       1
     ],
     [
