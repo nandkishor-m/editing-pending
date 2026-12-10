@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T04:41:17.770Z",
+  "fetchedAt": "2026-12-10T20:14:51.249Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -17,39 +17,63 @@
   "rows": [
     [
       null,
-      45
-    ],
-    [
-      "Northwest Indiana Auto Finance",
-      10
+      42
     ],
     [
       "DealerVision.com",
-      5
+      6
     ],
     [
-      "Smartlot Solutions",
-      5
-    ],
-    [
-      "Asbury Automotive Management L.L.C",
-      5
-    ],
-    [
-      "Yemm Auto",
+      "Rohrich Automotive Group",
       4
+    ],
+    [
+      "Auto Gallery Automotive Group",
+      4
+    ],
+    [
+      "Jenkins Auto Group",
+      3
+    ],
+    [
+      "Autos of Forney",
+      2
+    ],
+    [
+      "Silsbee Ford",
+      2
+    ],
+    [
+      "North Park Lincoln",
+      2
+    ],
+    [
+      "Russ Darrow Group, Inc.",
+      2
+    ],
+    [
+      "Northside Auto Sales",
+      2
+    ],
+    [
+      "Portsmouth Ford Lincoln",
+      2
+    ],
+    [
+      "Bud Clary Chevrolet, INC",
+      2
+    ],
+    [
+      "Dave Syverson Auto Center",
+      2
     ],
     [
       "Performance Automotive Network",
-      4
+      2
     ],
     [
-      "IM Marketplace GmBH",
-      3
-    ],
-    [
-      "Autmotive Marketing Solution - Main",
-      3
+      "Asbury Automotive Management L.L.C",
+      2
     ],
     [
       "Flexcar",
@@ -64,15 +88,11 @@
       1
     ],
     [
-      "Pritchard Companies",
+      "Ryan Buick GMC Cadillac",
       1
     ],
     [
-      "Mark Williams Auto Group",
-      1
-    ],
-    [
-      "Greenway Automotive Group",
+      "Van Horn Automotive Group",
       1
     ],
     [
