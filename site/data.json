@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T13:47:16.982Z",
+  "fetchedAt": "2026-12-10T04:41:17.770Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -17,15 +17,63 @@
   "rows": [
     [
       null,
+      45
+    ],
+    [
+      "Northwest Indiana Auto Finance",
+      10
+    ],
+    [
+      "DealerVision.com",
       5
     ],
     [
-      "Mark Williams Auto Group",
+      "Smartlot Solutions",
+      5
+    ],
+    [
+      "Asbury Automotive Management L.L.C",
+      5
+    ],
+    [
+      "Yemm Auto",
+      4
+    ],
+    [
+      "Performance Automotive Network",
+      4
+    ],
+    [
+      "IM Marketplace GmBH",
       3
     ],
     [
-      "Carolina Motor Company",
-      2
+      "Autmotive Marketing Solution - Main",
+      3
+    ],
+    [
+      "Flexcar",
+      1
+    ],
+    [
+      "Impex Auto Sales",
+      1
+    ],
+    [
+      "Gettel Automotive Group",
+      1
+    ],
+    [
+      "Pritchard Companies",
+      1
+    ],
+    [
+      "Mark Williams Auto Group",
+      1
+    ],
+    [
+      "Greenway Automotive Group",
+      1
     ],
     [
       "Runde Chevrolet, Inc.",
