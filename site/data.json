@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T20:14:51.249Z",
+  "fetchedAt": "2026-12-11T10:18:50.175Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -16,83 +16,11 @@
   ],
   "rows": [
     [
-      null,
-      42
-    ],
-    [
-      "DealerVision.com",
-      6
-    ],
-    [
-      "Rohrich Automotive Group",
-      4
-    ],
-    [
-      "Auto Gallery Automotive Group",
-      4
-    ],
-    [
-      "Jenkins Auto Group",
-      3
-    ],
-    [
-      "Autos of Forney",
-      2
-    ],
-    [
-      "Silsbee Ford",
-      2
-    ],
-    [
-      "North Park Lincoln",
-      2
-    ],
-    [
-      "Russ Darrow Group, Inc.",
-      2
-    ],
-    [
-      "Northside Auto Sales",
-      2
-    ],
-    [
-      "Portsmouth Ford Lincoln",
-      2
-    ],
-    [
-      "Bud Clary Chevrolet, INC",
-      2
-    ],
-    [
-      "Dave Syverson Auto Center",
-      2
-    ],
-    [
-      "Performance Automotive Network",
-      2
-    ],
-    [
       "Asbury Automotive Management L.L.C",
-      2
-    ],
-    [
-      "Flexcar",
       1
     ],
     [
-      "Impex Auto Sales",
-      1
-    ],
-    [
-      "Gettel Automotive Group",
-      1
-    ],
-    [
-      "Ryan Buick GMC Cadillac",
-      1
-    ],
-    [
-      "Van Horn Automotive Group",
+      null,
       1
     ],
     [
