@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T03:29:07.610Z",
+  "fetchedAt": "2026-12-12T18:48:00.049Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -16,32 +16,12 @@
   ],
   "rows": [
     [
+      "Impex Auto Sales",
+      5
+    ],
+    [
       null,
-      19
-    ],
-    [
-      "IM Marketplace GmBH",
-      7
-    ],
-    [
-      "Gettel Automotive Group",
-      4
-    ],
-    [
-      "Bergstrom Automotive",
-      3
-    ],
-    [
-      "Beck Motors",
-      2
-    ],
-    [
-      "Tauke Motors Incorporated",
-      2
-    ],
-    [
-      "Ryan Buick GMC Cadillac",
-      1
+      5
     ],
     [
       "Runde Chevrolet, Inc.",
