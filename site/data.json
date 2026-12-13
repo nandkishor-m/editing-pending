@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T18:48:00.049Z",
+  "fetchedAt": "2026-12-13T07:45:57.351Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -16,15 +16,11 @@
   ],
   "rows": [
     [
-      "Impex Auto Sales",
-      5
+      "Runde Chevrolet, Inc.",
+      0
     ],
     [
       null,
-      5
-    ],
-    [
-      "Runde Chevrolet, Inc.",
       0
     ]
   ]
