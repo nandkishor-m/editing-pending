@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T23:12:06.011Z",
+  "fetchedAt": "2026-12-14T10:44:08.410Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -16,19 +16,11 @@
   ],
   "rows": [
     [
-      null,
-      6
-    ],
-    [
-      "ZT Automotive",
-      4
-    ],
-    [
-      "Asbury Automotive Management L.L.C",
-      2
-    ],
-    [
       "Runde Chevrolet, Inc.",
+      0
+    ],
+    [
+      null,
       0
     ]
   ]
