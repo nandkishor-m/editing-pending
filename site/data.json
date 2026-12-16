@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T03:36:48.054Z",
+  "fetchedAt": "2026-12-16T14:49:32.097Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -17,11 +17,19 @@
   "rows": [
     [
       null,
-      13
+      4
     ],
     [
-      "IM Marketplace GmBH",
-      12
+      "Home Auto Group",
+      1
+    ],
+    [
+      "Auto Park Ford Bremen",
+      1
+    ],
+    [
+      "Davidson Auto Group",
+      1
     ],
     [
       "Bergstrom Automotive",
