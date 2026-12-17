@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T22:24:23.463Z",
+  "fetchedAt": "2026-12-17T02:37:38.898Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -17,26 +17,18 @@
   "rows": [
     [
       null,
-      41
+      37
     ],
     [
-      "New Deal Pre-Owned Autos",
+      "DealerVision.com",
+      14
+    ],
+    [
+      "Gettel Automotive Group",
       5
     ],
     [
-      "Briarwood Ford",
-      4
-    ],
-    [
-      "Russ Darrow Group, Inc.",
-      4
-    ],
-    [
-      "Speedway Car Sales",
-      4
-    ],
-    [
-      "Rim Revolution LLC",
+      "Carolina Motor Company",
       4
     ],
     [
@@ -44,11 +36,7 @@
       3
     ],
     [
-      "Jenkins Auto Group",
-      3
-    ],
-    [
-      "Northside Auto Sales",
+      "Subaru Calgary",
       3
     ],
     [
@@ -56,27 +44,19 @@
       2
     ],
     [
-      "World Car Auto Group",
+      "Performance Automotive Network",
       2
     ],
     [
-      "Modern Classic Motors INC",
-      2
-    ],
-    [
-      "Hershey Motors",
+      "Benitez Auto Group",
       1
     ],
     [
-      "Subaru Calgary",
+      "Rim Revolution LLC",
       1
     ],
     [
-      "Gettel Automotive Group",
-      1
-    ],
-    [
-      "Auto Park Ford Bremen",
+      "IM Marketplace GmBH",
       1
     ],
     [
