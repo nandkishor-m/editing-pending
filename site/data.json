@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T08:50:39.140Z",
+  "fetchedAt": "2026-12-17T15:26:02.492Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -17,15 +17,51 @@
   "rows": [
     [
       null,
-      10
+      26
     ],
     [
-      "IM Marketplace GmBH",
-      8
+      "Rawian Oy",
+      6
     ],
     [
-      "AutoGiant USA",
+      "Big Valley Ford",
+      5
+    ],
+    [
+      "Flexcar",
+      3
+    ],
+    [
+      "Toronto Honda",
       2
+    ],
+    [
+      "Rohrich Automotive Group",
+      2
+    ],
+    [
+      "Gettel Automotive Group",
+      2
+    ],
+    [
+      "Speedway Car Sales",
+      2
+    ],
+    [
+      "Impex Auto Sales",
+      1
+    ],
+    [
+      "Jenkins Auto Group",
+      1
+    ],
+    [
+      "Graff Auto Campus",
+      1
+    ],
+    [
+      "Davidson Auto Group",
+      1
     ],
     [
       "Runde Chevrolet, Inc.",
