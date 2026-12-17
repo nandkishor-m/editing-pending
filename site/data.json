@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T19:52:21.694Z",
+  "fetchedAt": "2026-12-17T23:10:51.820Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -16,15 +16,11 @@
   ],
   "rows": [
     [
-      null,
-      2
-    ],
-    [
-      "Flexcar",
+      "Apex Automotive Group",
       1
     ],
     [
-      "Pritchard Companies",
+      null,
       1
     ],
     [
