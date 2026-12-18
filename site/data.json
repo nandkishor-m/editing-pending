@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T23:10:51.820Z",
+  "fetchedAt": "2026-12-18T02:16:35.662Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -16,11 +16,35 @@
   ],
   "rows": [
     [
-      "Apex Automotive Group",
+      null,
+      26
+    ],
+    [
+      "Auto Deal Makers",
+      16
+    ],
+    [
+      "Germain of Beavercreek I, LLC dba Germain Ford of ",
+      3
+    ],
+    [
+      "MyCar: Trucktown",
+      2
+    ],
+    [
+      "Performance Automotive Network",
+      2
+    ],
+    [
+      "Gettel Automotive Group",
       1
     ],
     [
-      null,
+      "Wood Motor Company",
+      1
+    ],
+    [
+      "Vindevers Autohaus of Sylvania",
       1
     ],
     [
