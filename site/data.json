@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T19:44:34.516Z",
+  "fetchedAt": "2026-12-18T23:07:40.152Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -17,42 +17,50 @@
   "rows": [
     [
       null,
-      63
-    ],
-    [
-      "DNX MOTOR SALES",
-      33
-    ],
-    [
-      "Teton solutions Group",
-      8
+      29
     ],
     [
       "Amato Hyundai Of Glendale",
       7
     ],
     [
-      "Bob Johnson Automotive Group",
+      "DealerVision.com",
+      5
+    ],
+    [
+      "Victory Automotive Group",
       4
     ],
     [
-      "DealerVision.com",
+      "Apex Automotive Group",
       3
     ],
     [
-      "Davidson Auto Group",
+      "Christi Hubler Chevrolet",
       3
     ],
     [
-      "Asbury Automotive Management L.L.C",
-      3
+      "Icon Motors Group",
+      2
     ],
     [
-      "ZT Automotive",
+      "LuxuryMotorCars",
       1
     ],
     [
-      "Renny Bettan",
+      "Audi Cape Fear",
+      1
+    ],
+    [
+      "Median Media LLC",
+      1
+    ],
+    [
+      "Mark Miller Subaru, Inc.",
+      1
+    ],
+    [
+      "Modern Classic Motors INC",
       1
     ],
     [
