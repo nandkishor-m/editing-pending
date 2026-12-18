@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T15:10:49.153Z",
+  "fetchedAt": "2026-12-18T19:44:34.516Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -17,15 +17,43 @@
   "rows": [
     [
       null,
+      63
+    ],
+    [
+      "DNX MOTOR SALES",
+      33
+    ],
+    [
+      "Teton solutions Group",
+      8
+    ],
+    [
+      "Amato Hyundai Of Glendale",
       7
     ],
     [
-      "Asbury Automotive Management L.L.C",
-      5
+      "Bob Johnson Automotive Group",
+      4
     ],
     [
-      "Rawian Oy",
-      2
+      "DealerVision.com",
+      3
+    ],
+    [
+      "Davidson Auto Group",
+      3
+    ],
+    [
+      "Asbury Automotive Management L.L.C",
+      3
+    ],
+    [
+      "ZT Automotive",
+      1
+    ],
+    [
+      "Renny Bettan",
+      1
     ],
     [
       "Runde Chevrolet, Inc.",
