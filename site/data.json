@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T02:02:00.951Z",
+  "fetchedAt": "2026-12-19T07:44:11.880Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -17,34 +17,22 @@
   "rows": [
     [
       null,
-      68
-    ],
-    [
-      "DealerVision.com",
-      22
+      37
     ],
     [
       "Baxter Automotive",
-      14
+      15
     ],
     [
       "Asbury Automotive Management L.L.C",
       5
     ],
     [
-      "Russ Darrow Group, Inc.",
-      4
-    ],
-    [
-      "iDeal Auto Imports, LLC",
-      3
-    ],
-    [
       "Bud Clary Chevrolet, INC",
       3
     ],
     [
-      "Faircy Automotive",
+      "Performance Automotive Network",
       3
     ],
     [
@@ -52,19 +40,11 @@
       2
     ],
     [
-      "Sound auto and finance",
+      "Bob Johnson Automotive Group",
       2
     ],
     [
-      "Auto Deal Makers",
-      1
-    ],
-    [
       "Lee Group",
-      1
-    ],
-    [
-      "North Park Lincoln",
       1
     ],
     [
@@ -76,11 +56,11 @@
       1
     ],
     [
-      "Northside Auto Sales",
+      "Speedway Car Sales",
       1
     ],
     [
-      "Portsmouth Ford Lincoln",
+      "Northside Auto Sales",
       1
     ],
     [
@@ -89,10 +69,6 @@
     ],
     [
       "MST Trading, LLC DBA Always Motors",
-      1
-    ],
-    [
-      "Performance Automotive Network",
       1
     ],
     [
