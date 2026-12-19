@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T13:37:18.350Z",
+  "fetchedAt": "2026-12-19T17:52:40.022Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -17,14 +17,50 @@
   "rows": [
     [
       null,
-      4
+      31
     ],
     [
-      "IM Marketplace GmBH",
+      "DealerVision.com",
+      15
+    ],
+    [
+      "2d5f0eb5f Dellenbach Motors",
       3
     ],
     [
-      "Shelly Motors Ltd",
+      "Covert Bee Cave",
+      2
+    ],
+    [
+      "ZT Automotive",
+      2
+    ],
+    [
+      "Cornhusker Auto Center",
+      2
+    ],
+    [
+      "Mark Williams Auto Group",
+      2
+    ],
+    [
+      "MEI Inc",
+      1
+    ],
+    [
+      "North Park Lincoln",
+      1
+    ],
+    [
+      "Gettel Automotive Group",
+      1
+    ],
+    [
+      "Main Street Motors",
+      1
+    ],
+    [
+      "Vindevers Autohaus of Sylvania",
       1
     ],
     [
