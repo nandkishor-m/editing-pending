@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T23:29:37.671Z",
+  "fetchedAt": "2026-12-20T02:12:59.102Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -17,34 +17,42 @@
   "rows": [
     [
       null,
-      11
+      20
+    ],
+    [
+      "DealerVision.com",
+      6
     ],
     [
       "Brandon Steven Motors",
       3
     ],
     [
-      "MyCar: Trucktown",
-      2
+      "Landers Dodge Chrysler Jeep RAM",
+      3
     ],
     [
-      "Planet Honda, Planet Hyundai, Leo Payne Honda & Ge",
-      2
+      "Germain of Beavercreek I, LLC dba Germain Ford of ",
+      3
+    ],
+    [
+      "ZT Automotive",
+      1
+    ],
+    [
+      "MyCar: Trucktown",
+      1
     ],
     [
       "North Park Lincoln",
       1
     ],
     [
-      "ROSI Automotive Group",
+      "Charlie Clark Hyundai",
       1
     ],
     [
-      "World Car Auto Group",
-      1
-    ],
-    [
-      "Wood Motor Company",
+      "Mccurley Subaru Of Yakima",
       1
     ],
     [
