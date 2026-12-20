@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T14:31:59.188Z",
+  "fetchedAt": "2026-12-20T18:45:31.051Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -16,19 +16,11 @@
   ],
   "rows": [
     [
-      null,
-      12
-    ],
-    [
-      "MY Naghi",
-      6
-    ],
-    [
-      "KDK Auto Brokers",
-      6
-    ],
-    [
       "Runde Chevrolet, Inc.",
+      0
+    ],
+    [
+      null,
       0
     ]
   ]
