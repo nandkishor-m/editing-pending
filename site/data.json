@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T08:11:38.752Z",
+  "fetchedAt": "2026-12-20T14:31:59.188Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -17,19 +17,15 @@
   "rows": [
     [
       null,
-      3
+      12
     ],
     [
-      "ZT Automotive",
-      1
+      "MY Naghi",
+      6
     ],
     [
-      "Parks Chevrolet Richmond",
-      1
-    ],
-    [
-      "Worldwide Motors LTD dba Paragon Acura",
-      1
+      "KDK Auto Brokers",
+      6
     ],
     [
       "Runde Chevrolet, Inc.",
