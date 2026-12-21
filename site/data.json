@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T06:43:38.428Z",
+  "fetchedAt": "2026-12-21T16:17:00.723Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -16,11 +16,67 @@
   ],
   "rows": [
     [
+      null,
+      35
+    ],
+    [
+      "Sprinkler Used Cars",
+      10
+    ],
+    [
+      "Hatimi Auto LLC",
+      3
+    ],
+    [
+      "Asbury Automotive Management L.L.C",
+      3
+    ],
+    [
+      "Auto Reum",
+      2
+    ],
+    [
       "Rawian Oy",
+      2
+    ],
+    [
+      "Think Reliable Auto",
+      2
+    ],
+    [
+      "Gettel Automotive Group",
+      2
+    ],
+    [
+      "Wood Motor Company",
+      2
+    ],
+    [
+      "Parks Chevrolet Richmond",
+      2
+    ],
+    [
+      "Simmons-Rockwell Automotive Dealerships",
+      2
+    ],
+    [
+      "Toronto Honda",
       1
     ],
     [
-      null,
+      "Petersen CDJR",
+      1
+    ],
+    [
+      "Ferris Chevrolet, Inc",
+      1
+    ],
+    [
+      "Hondru Auto Group(US)",
+      1
+    ],
+    [
+      "Rolls-Royce Motor Cars Raleigh",
       1
     ],
     [
