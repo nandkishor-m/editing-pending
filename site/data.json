@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T23:05:26.727Z",
+  "fetchedAt": "2026-12-22T03:51:27.916Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -17,30 +17,58 @@
   "rows": [
     [
       null,
-      33
+      54
     ],
     [
-      "2d5f0eb5f Dellenbach Motors",
-      10
+      "Prestige Auto Sales",
+      5
     ],
     [
-      "Asbury Automotive Management L.L.C",
-      6
+      "Bridgeton Auto Mall",
+      5
+    ],
+    [
+      "ZT Automotive",
+      4
+    ],
+    [
+      "Dave Syverson Auto Center",
+      4
+    ],
+    [
+      "MST Trading, LLC DBA Always Motors",
+      4
+    ],
+    [
+      "Flexcar",
+      3
+    ],
+    [
+      "World Car Auto Group",
+      3
+    ],
+    [
+      "Christi Hubler Chevrolet",
+      3
     ],
     [
       "Jenkins Auto Group",
-      3
+      2
     ],
     [
-      "Bergstrom Automotive",
-      3
+      "Autos of Forney",
+      2
     ],
     [
-      "Greenway Automotive Group",
-      3
+      "DealerVision.com",
+      2
     ],
     [
-      "Russ Darrow Group, Inc.",
+      "Gettel Automotive Group",
+      2
+    ],
+    [
+      "S&L Motors, Pulaski WI",
       2
     ],
     [
@@ -48,15 +76,43 @@
       2
     ],
     [
-      "Performance Automotive Network",
+      "Greenway Automotive Group",
       2
+    ],
+    [
+      "North Park Lincoln",
+      1
+    ],
+    [
+      "Autoaxis",
+      1
     ],
     [
       "S&S Motors",
       1
     ],
     [
-      "Gettel Automotive Group",
+      "Russ Darrow Group, Inc.",
+      1
+    ],
+    [
+      "Northside Auto Sales",
+      1
+    ],
+    [
+      "Greenville Automotive Group",
+      1
+    ],
+    [
+      "Faircy Automotive",
+      1
+    ],
+    [
+      "Performance Automotive Network",
+      1
+    ],
+    [
+      "Bud Clary Chevrolet, INC",
       1
     ],
     [
