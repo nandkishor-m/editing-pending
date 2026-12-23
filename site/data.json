@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T09:11:55.900Z",
+  "fetchedAt": "2026-12-23T16:37:04.968Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -17,18 +17,50 @@
   "rows": [
     [
       null,
-      6
+      23
     ],
     [
-      "Rawian Oy",
+      "Jenkins Auto Group",
+      9
+    ],
+    [
+      "Jim Schmidt Automotive",
       3
     ],
     [
-      "Bergstrom Automotive",
+      "DealerVision.com",
       2
     ],
     [
-      "Parks Chevrolet Richmond",
+      "Apex Automotive Group",
+      2
+    ],
+    [
+      "Covert Bee Cave",
+      1
+    ],
+    [
+      "Impex Auto Sales",
+      1
+    ],
+    [
+      "West Mitsubishi",
+      1
+    ],
+    [
+      "Yemm Auto",
+      1
+    ],
+    [
+      "Capital Chevrolet Inc.",
+      1
+    ],
+    [
+      "Van Horn Automotive Group",
+      1
+    ],
+    [
+      "Rolls-Royce Motor Cars Raleigh",
       1
     ],
     [
