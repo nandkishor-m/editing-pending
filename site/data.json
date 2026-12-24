@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T07:55:30.718Z",
+  "fetchedAt": "2026-12-24T15:19:37.946Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -17,14 +17,30 @@
   "rows": [
     [
       null,
+      10
+    ],
+    [
+      "Starling Chevrolet",
       3
     ],
     [
-      "Autohighway",
+      "KDK Auto Brokers",
       2
     ],
     [
-      "Bud Clary Chevrolet, INC",
+      "Yemm Auto",
+      2
+    ],
+    [
+      "Flexcar",
+      1
+    ],
+    [
+      "Mondial car Sarl",
+      1
+    ],
+    [
+      "Davidson Auto Group",
       1
     ],
     [
