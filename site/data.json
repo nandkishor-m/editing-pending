@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T15:19:37.946Z",
+  "fetchedAt": "2026-12-24T20:43:37.838Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -17,30 +17,50 @@
   "rows": [
     [
       null,
-      10
+      37
     ],
     [
-      "Starling Chevrolet",
-      3
+      "Envision Management Group",
+      12
     ],
     [
-      "KDK Auto Brokers",
+      "McGee Automotive Family",
+      9
+    ],
+    [
+      "Silsbee Ford",
+      4
+    ],
+    [
+      "Hawthorne Auto Square",
+      4
+    ],
+    [
+      "Gettel Automotive Group",
       2
     ],
     [
-      "Yemm Auto",
-      2
-    ],
-    [
-      "Flexcar",
+      "ZT Automotive",
       1
     ],
     [
-      "Mondial car Sarl",
+      "Car Bargain",
       1
     ],
     [
-      "Davidson Auto Group",
+      "LUXURY IMPORTS",
+      1
+    ],
+    [
+      "Covert Auto Group",
+      1
+    ],
+    [
+      "Pritchard Companies",
+      1
+    ],
+    [
+      "Faircy Automotive",
       1
     ],
     [
