@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T20:43:37.838Z",
+  "fetchedAt": "2026-12-25T00:49:18.767Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -16,55 +16,11 @@
   ],
   "rows": [
     [
-      null,
-      37
-    ],
-    [
-      "Envision Management Group",
-      12
-    ],
-    [
-      "McGee Automotive Family",
-      9
-    ],
-    [
-      "Silsbee Ford",
-      4
-    ],
-    [
-      "Hawthorne Auto Square",
-      4
-    ],
-    [
-      "Gettel Automotive Group",
-      2
-    ],
-    [
-      "ZT Automotive",
-      1
-    ],
-    [
-      "Car Bargain",
-      1
-    ],
-    [
-      "LUXURY IMPORTS",
-      1
-    ],
-    [
-      "Covert Auto Group",
-      1
-    ],
-    [
-      "Pritchard Companies",
-      1
-    ],
-    [
-      "Faircy Automotive",
-      1
-    ],
-    [
       "Runde Chevrolet, Inc.",
+      0
+    ],
+    [
+      null,
       0
     ]
   ]
