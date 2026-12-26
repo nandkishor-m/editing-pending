@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T20:31:06.051Z",
+  "fetchedAt": "2026-12-26T23:56:44.281Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -17,6 +17,10 @@
   "rows": [
     [
       null,
+      12
+    ],
+    [
+      "Bud Clary Chevrolet, INC",
       4
     ],
     [
@@ -24,11 +28,27 @@
       2
     ],
     [
+      "North Park Lincoln",
+      1
+    ],
+    [
+      "Brandon Steven Motors",
+      1
+    ],
+    [
+      "Carter Myers Automotive",
+      1
+    ],
+    [
+      "Yoder Family of Companies",
+      1
+    ],
+    [
       "Worldwide Motors LTD dba Paragon Acura",
       1
     ],
     [
-      "Best Deal Auto Sales, INC.",
+      "Asbury Automotive Management L.L.C",
       1
     ],
     [
