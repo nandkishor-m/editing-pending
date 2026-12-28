@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T01:34:08.474Z",
+  "fetchedAt": "2026-12-28T08:47:57.348Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -17,14 +17,14 @@
   "rows": [
     [
       null,
-      14
+      4
+    ],
+    [
+      "Midwest Auto Group",
+      2
     ],
     [
       "IM Marketplace GmBH",
-      12
-    ],
-    [
-      "ZT Automotive",
       2
     ],
     [
