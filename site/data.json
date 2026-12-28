@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T08:47:57.348Z",
+  "fetchedAt": "2026-12-28T19:29:03.433Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -17,15 +17,23 @@
   "rows": [
     [
       null,
+      25
+    ],
+    [
+      "Asbury Automotive Management L.L.C",
+      19
+    ],
+    [
+      "Gettel Automotive Group",
       4
     ],
     [
-      "Midwest Auto Group",
-      2
+      "DealerVision.com",
+      1
     ],
     [
-      "IM Marketplace GmBH",
-      2
+      "Elite Auto Marketing Solutions",
+      1
     ],
     [
       "Runde Chevrolet, Inc.",
