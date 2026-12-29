@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T02:33:51.368Z",
+  "fetchedAt": "2026-12-29T09:57:49.083Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -16,39 +16,11 @@
   ],
   "rows": [
     [
-      null,
-      15
-    ],
-    [
-      "Asbury Automotive Management L.L.C",
-      7
-    ],
-    [
-      "Home Auto Group",
-      2
-    ],
-    [
-      "Janssen Auto Group",
-      2
-    ],
-    [
-      "Flood Auto Group",
-      1
-    ],
-    [
-      "Bridgeton Auto Mall",
-      1
-    ],
-    [
-      "Bergstrom Automotive",
-      1
-    ],
-    [
-      "Vindevers Autohaus of Sylvania",
-      1
-    ],
-    [
       "Runde Chevrolet, Inc.",
+      0
+    ],
+    [
+      null,
       0
     ]
   ]
