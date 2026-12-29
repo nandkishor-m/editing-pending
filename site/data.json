@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T17:44:38.124Z",
+  "fetchedAt": "2026-12-29T22:52:05.187Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -17,26 +17,70 @@
   "rows": [
     [
       null,
-      12
+      44
     ],
     [
-      "Yemm Auto",
-      3
+      "Asbury Automotive Management L.L.C",
+      10
     ],
     [
       "DealerVision.com",
-      3
+      8
+    ],
+    [
+      "Performance Automotive Network",
+      6
     ],
     [
       "greenway auto group 2",
       3
     ],
     [
-      "Van Horn Automotive Group",
+      "Bergstrom Automotive",
+      3
+    ],
+    [
+      "Smartlot Solutions",
       2
     ],
     [
-      "ZT Automotive",
+      "Bud Clary Chevrolet, INC",
+      2
+    ],
+    [
+      "DIOGO MANUEL DA COSTA SANTOS UNIPESSOAL LDA",
+      2
+    ],
+    [
+      "Flexcar",
+      1
+    ],
+    [
+      "Wiz Leasing Inc",
+      1
+    ],
+    [
+      "Joshua Trownsell",
+      1
+    ],
+    [
+      "Speedway Car Sales",
+      1
+    ],
+    [
+      "Northtown Automotive",
+      1
+    ],
+    [
+      "Carter Myers Automotive",
+      1
+    ],
+    [
+      "Greenway Automotive Group",
+      1
+    ],
+    [
+      "Van Horn Automotive Group",
       1
     ],
     [
