@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T19:29:03.433Z",
+  "fetchedAt": "2026-12-29T02:33:51.368Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -17,22 +17,34 @@
   "rows": [
     [
       null,
-      25
+      15
     ],
     [
       "Asbury Automotive Management L.L.C",
-      19
+      7
     ],
     [
-      "Gettel Automotive Group",
-      4
+      "Home Auto Group",
+      2
     ],
     [
-      "DealerVision.com",
+      "Janssen Auto Group",
+      2
+    ],
+    [
+      "Flood Auto Group",
       1
     ],
     [
-      "Elite Auto Marketing Solutions",
+      "Bridgeton Auto Mall",
+      1
+    ],
+    [
+      "Bergstrom Automotive",
+      1
+    ],
+    [
+      "Vindevers Autohaus of Sylvania",
       1
     ],
     [
