@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T17:58:11.676Z",
+  "fetchedAt": "2026-12-30T23:21:30.295Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -17,42 +17,54 @@
   "rows": [
     [
       null,
-      33
+      44
     ],
     [
       "Studio_Instant_library",
       21
     ],
     [
-      "Gettel Automotive Group",
-      5
-    ],
-    [
-      "Flexcar",
-      1
-    ],
-    [
-      "Home Auto Group",
-      1
-    ],
-    [
-      "Teton solutions Group",
-      1
-    ],
-    [
-      "Russ Darrow Group, Inc.",
-      1
-    ],
-    [
-      "S&L Motors, Pulaski WI",
-      1
-    ],
-    [
-      "Davidson Auto Group",
-      1
-    ],
-    [
       "Asbury Automotive Management L.L.C",
+      9
+    ],
+    [
+      "DealerVision.com",
+      3
+    ],
+    [
+      "COTTAGEVILLE MOTORS",
+      2
+    ],
+    [
+      "Yoder Family of Companies",
+      2
+    ],
+    [
+      "Audi Cape Fear",
+      1
+    ],
+    [
+      "Jenkins Auto Group",
+      1
+    ],
+    [
+      "Twin Rivers Auto Group",
+      1
+    ],
+    [
+      "Wood Motor Company",
+      1
+    ],
+    [
+      "LES PRESTATIONS DE L'AUTO",
+      1
+    ],
+    [
+      "Worldwide Motors LTD dba Paragon Acura",
+      1
+    ],
+    [
+      "Simmons-Rockwell Automotive Dealerships",
       1
     ],
     [
