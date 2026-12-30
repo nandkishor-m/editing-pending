@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T22:52:05.187Z",
+  "fetchedAt": "2026-12-30T03:06:02.509Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -17,70 +17,62 @@
   "rows": [
     [
       null,
-      44
-    ],
-    [
-      "Asbury Automotive Management L.L.C",
-      10
+      49
     ],
     [
       "DealerVision.com",
-      8
+      15
     ],
     [
-      "Performance Automotive Network",
-      6
+      "IM Marketplace GmBH",
+      10
+    ],
+    [
+      "Capital Chevrolet Inc.",
+      4
+    ],
+    [
+      "ZT Automotive",
+      3
+    ],
+    [
+      "LUXURY IMPORTS",
+      3
+    ],
+    [
+      "C.A.R. Automotive LLC",
+      3
     ],
     [
       "greenway auto group 2",
       3
     ],
     [
-      "Bergstrom Automotive",
-      3
-    ],
-    [
-      "Smartlot Solutions",
-      2
-    ],
-    [
-      "Bud Clary Chevrolet, INC",
-      2
-    ],
-    [
-      "DIOGO MANUEL DA COSTA SANTOS UNIPESSOAL LDA",
-      2
-    ],
-    [
-      "Flexcar",
-      1
-    ],
-    [
-      "Wiz Leasing Inc",
-      1
-    ],
-    [
-      "Joshua Trownsell",
-      1
-    ],
-    [
-      "Speedway Car Sales",
-      1
-    ],
-    [
-      "Northtown Automotive",
-      1
-    ],
-    [
-      "Carter Myers Automotive",
-      1
-    ],
-    [
       "Greenway Automotive Group",
+      2
+    ],
+    [
+      "Budweiser Motors",
       1
     ],
     [
-      "Van Horn Automotive Group",
+      "Hawthorne Auto Square",
+      1
+    ],
+    [
+      "Bergstrom Automotive",
+      1
+    ],
+    [
+      "H&K Chevrolet Family Auto",
+      1
+    ],
+    [
+      "Marthaler Honda of Ashland",
+      1
+    ],
+    [
+      "Asbury Automotive Management L.L.C",
       1
     ],
     [
