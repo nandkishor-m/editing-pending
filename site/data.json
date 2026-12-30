@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T10:35:06.422Z",
+  "fetchedAt": "2026-12-30T17:58:11.676Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -17,22 +17,42 @@
   "rows": [
     [
       null,
-      26
+      33
     ],
     [
       "Studio_Instant_library",
       21
     ],
     [
-      "MY Naghi",
-      3
+      "Gettel Automotive Group",
+      5
     ],
     [
-      "Jenkins Auto Group",
+      "Flexcar",
       1
     ],
     [
-      "IM Marketplace GmBH",
+      "Home Auto Group",
+      1
+    ],
+    [
+      "Teton solutions Group",
+      1
+    ],
+    [
+      "Russ Darrow Group, Inc.",
+      1
+    ],
+    [
+      "S&L Motors, Pulaski WI",
+      1
+    ],
+    [
+      "Davidson Auto Group",
+      1
+    ],
+    [
+      "Asbury Automotive Management L.L.C",
       1
     ],
     [
