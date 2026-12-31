@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T23:21:30.295Z",
+  "fetchedAt": "2026-12-31T03:44:50.505Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -17,54 +17,62 @@
   "rows": [
     [
       null,
-      44
+      45
     ],
     [
       "Studio_Instant_library",
       21
     ],
     [
-      "Asbury Automotive Management L.L.C",
-      9
+      "Car Central",
+      4
     ],
     [
       "DealerVision.com",
+      4
+    ],
+    [
+      "Asbury Automotive Management L.L.C",
       3
+    ],
+    [
+      "DNX MOTOR SALES",
+      2
     ],
     [
       "COTTAGEVILLE MOTORS",
       2
     ],
     [
-      "Yoder Family of Companies",
+      "Capital Chevrolet Inc.",
       2
     ],
     [
-      "Audi Cape Fear",
+      "Home Auto Group",
       1
     ],
     [
-      "Jenkins Auto Group",
+      "ZT Automotive",
       1
     ],
     [
-      "Twin Rivers Auto Group",
+      "Russ Darrow Group, Inc.",
       1
     ],
     [
-      "Wood Motor Company",
+      "Brandon Steven Motors",
       1
     ],
     [
-      "LES PRESTATIONS DE L'AUTO",
+      "Northside Auto Sales",
       1
     ],
     [
-      "Worldwide Motors LTD dba Paragon Acura",
+      "Rim Revolution LLC",
       1
     ],
     [
-      "Simmons-Rockwell Automotive Dealerships",
+      "Germain of Beavercreek I, LLC dba Germain Ford of ",
       1
     ],
     [
