@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T00:12:21.830Z",
+  "fetchedAt": "2027-01-01T06:53:55.431Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -17,7 +17,7 @@
   "rows": [
     [
       null,
-      80
+      64
     ],
     [
       "Studio_Instant_library",
@@ -32,18 +32,6 @@
       9
     ],
     [
-      "Van Horn Automotive Group",
-      8
-    ],
-    [
-      "Impex Auto Sales",
-      7
-    ],
-    [
-      "Teton solutions Group",
-      4
-    ],
-    [
       "Rim Revolution LLC",
       4
     ],
@@ -56,12 +44,16 @@
       2
     ],
     [
+      "Bergstrom Automotive",
+      2
+    ],
+    [
       "Greenway Automotive Group",
       2
     ],
     [
-      "Superior Auto, INC",
-      1
+      "Bob Johnson Automotive Group",
+      2
     ],
     [
       "Elite Auto Marketing Solutions",
