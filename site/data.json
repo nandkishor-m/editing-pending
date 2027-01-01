@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T15:29:13.083Z",
+  "fetchedAt": "2027-01-01T21:46:56.169Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -17,22 +17,30 @@
   "rows": [
     [
       null,
-      106
+      174
     ],
     [
       "Studio_Instant_library",
       27
     ],
     [
-      "Jenkins Auto Group",
-      24
-    ],
-    [
       "Greenway Automotive Group",
       15
     ],
     [
+      "Asbury Automotive Management L.L.C",
+      15
+    ],
+    [
       "DealerVision.com",
+      13
+    ],
+    [
+      "Preston Motor Automotive Group",
+      13
+    ],
+    [
+      "Jenkins Auto Group",
       12
     ],
     [
@@ -40,19 +48,59 @@
       9
     ],
     [
+      "Flexcar",
+      8
+    ],
+    [
+      "Germain of Beavercreek I, LLC dba Germain Ford of ",
+      8
+    ],
+    [
       "Covert Auto Group",
       6
+    ],
+    [
+      "New Deal Pre-Owned Autos",
+      5
+    ],
+    [
+      "North Park Lincoln",
+      4
     ],
     [
       "Rim Revolution LLC",
       4
     ],
     [
-      "Apex Automotive Group",
+      "Gettel Automotive Group",
+      3
+    ],
+    [
+      "Russ Darrow Group, Inc.",
+      3
+    ],
+    [
+      "Briarwood Ford",
+      3
+    ],
+    [
+      "Wood Motor Company",
+      3
+    ],
+    [
+      "ZT Automotive",
       2
     ],
     [
-      "Smartlot Solutions",
+      "World Car Auto Group",
+      2
+    ],
+    [
+      "Starling Chevrolet",
+      2
+    ],
+    [
+      "Boardman Subaru and Imports",
       2
     ],
     [
@@ -60,8 +108,36 @@
       2
     ],
     [
+      "Faircy Automotive",
+      2
+    ],
+    [
+      "Smartlot Solutions",
+      2
+    ],
+    [
+      "Modern Classic Motors INC",
+      2
+    ],
+    [
       "Bob Johnson Automotive Group",
       2
+    ],
+    [
+      "Impex Auto Sales",
+      1
+    ],
+    [
+      "Ideal Cars",
+      1
+    ],
+    [
+      "Dream Automotive",
+      1
+    ],
+    [
+      "Graff Auto Campus",
+      1
     ],
     [
       "Elite Auto Marketing Solutions",
