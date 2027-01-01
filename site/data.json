@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T18:59:51.816Z",
+  "fetchedAt": "2027-01-01T00:12:21.830Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -17,74 +17,54 @@
   "rows": [
     [
       null,
-      101
+      80
     ],
     [
       "Studio_Instant_library",
       27
     ],
     [
+      "DealerVision.com",
+      12
+    ],
+    [
       "Altawkilat",
       9
     ],
     [
-      "Rawian Oy",
-      9
-    ],
-    [
-      "Gettel Automotive Group",
-      9
-    ],
-    [
-      "DealerVision.com",
+      "Van Horn Automotive Group",
       8
     ],
     [
-      "Jenkins Auto Group",
-      6
+      "Impex Auto Sales",
+      7
     ],
     [
-      "Speedway Car Sales",
-      6
-    ],
-    [
-      "Yoder Family of Companies",
-      5
-    ],
-    [
-      "MY Naghi",
+      "Teton solutions Group",
       4
-    ],
-    [
-      "Asbury Automotive Management L.L.C",
-      4
-    ],
-    [
-      "ZT Automotive",
-      3
-    ],
-    [
-      "Van Horn Automotive Group",
-      3
-    ],
-    [
-      "North Park Lincoln",
-      2
     ],
     [
       "Rim Revolution LLC",
+      4
+    ],
+    [
+      "Covert Auto Group",
+      3
+    ],
+    [
+      "Smartlot Solutions",
       2
     ],
     [
-      "IM Marketplace GmBH",
+      "Greenway Automotive Group",
       2
     ],
     [
-      "Strategic Vehicle Solutions",
+      "Superior Auto, INC",
       1
     ],
     [
-      "Meyer Imports DBA Berwyn Kia",
+      "Elite Auto Marketing Solutions",
       1
     ],
     [
