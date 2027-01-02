@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T02:15:55.231Z",
+  "fetchedAt": "2027-01-02T09:16:04.588Z",
   "metabaseUrl": "https://metabase.spyne.ai",
   "questionId": "6501",
   "columns": [
@@ -17,22 +17,22 @@
   "rows": [
     [
       null,
-      123
+      127
     ],
     [
       "Studio_Instant_library",
       27
     ],
     [
-      "Greenway Automotive Group",
-      15
+      "Asbury Automotive Management L.L.C",
+      20
     ],
     [
-      "Preston Motor Automotive Group",
+      "KDK Auto Brokers",
       13
     ],
     [
-      "Asbury Automotive Management L.L.C",
+      "Post Oak Toyota",
       12
     ],
     [
@@ -40,79 +40,87 @@
       9
     ],
     [
-      "DealerVision.com",
-      8
+      "World Car Auto Group",
+      6
+    ],
+    [
+      "Gettel Automotive Group",
+      5
     ],
     [
       "Jenkins Auto Group",
       5
     ],
     [
-      "Rim Revolution LLC",
+      "Nelson Automotive Inc",
       4
     ],
     [
-      "Briarwood Ford",
+      "ZT Automotive",
       3
     ],
     [
-      "World Car Auto Group",
-      3
+      "Kian Motors INC",
+      2
+    ],
+    [
+      "Apex Automotive Group",
+      2
+    ],
+    [
+      "Rohrich Automotive Group",
+      2
+    ],
+    [
+      "Eastern Digital",
+      2
+    ],
+    [
+      "Performance Automotive Network",
+      2
+    ],
+    [
+      "Courtesy Automotive Group",
+      2
+    ],
+    [
+      "greenway auto group 2",
+      2
+    ],
+    [
+      "Kayser Chevrolet",
+      1
+    ],
+    [
+      "Silsbee Ford",
+      1
     ],
     [
       "Covert Auto Group",
-      3
-    ],
-    [
-      "Wood Motor Company",
-      3
-    ],
-    [
-      "ZT Automotive",
-      2
-    ],
-    [
-      "Russ Darrow Group, Inc.",
-      2
-    ],
-    [
-      "Gettel Automotive Group",
-      2
-    ],
-    [
-      "Starling Chevrolet",
-      2
-    ],
-    [
-      "Modern Classic Motors INC",
-      2
-    ],
-    [
-      "Smartlot Solutions",
-      2
-    ],
-    [
-      "Ideal Cars",
       1
     ],
     [
-      "Impex Auto Sales",
+      "Ryan Buick GMC Cadillac",
       1
     ],
     [
-      "Capital Chevrolet Inc.",
+      "Yoder Family of Companies",
       1
     ],
     [
-      "Hewlett Volkswagen, LP",
+      "Speedway Car Sales",
       1
     ],
     [
-      "Elite Auto Marketing Solutions",
+      "Whitewater Motors Incorporated",
       1
     ],
     [
-      "Boardman Subaru and Imports",
+      "Your Choice Auto LLC",
+      1
+    ],
+    [
+      "IM Marketplace GmBH",
       1
     ],
     [
